@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Advanced Wealth Tracker</string>
+    <string name="nn_ri_tab_input">Input</string>
+    <string name="nn_ri_tab_analytics">Analytics</string>
+    <string name="nn_ri_tab_profile">Profile</string>
+    <string name="nn_ri_hint_income">Income</string>
+    <string name="nn_ri_hint_expenses">Expenses</string>
+    <string name="nn_ri_btn_save_calculate">Save/Calculate</string>
+    <string name="nn_ri_error_income_required">Income is required</string>
+    <string name="nn_ri_error_expenses_required">Expenses are required</string>
+    <string name="nn_ri_error_income_invalid">Enter valid income</string>
+    <string name="nn_ri_error_expenses_invalid">Enter valid expenses</string>
+    <string name="nn_ri_income_label">Income</string>
+    <string name="nn_ri_expenses_label">Expenses</string>
+    <string name="nn_ri_k_label">K value</string>
+    <string name="nn_ri_final_savings_label">Final Savings</string>
+    <string name="nn_ri_default_value">0.00</string>
+    <string name="nn_ri_profile_name_label">Name</string>
+    <string name="nn_ri_profile_surname_label">Surname</string>
+    <string name="nn_ri_profile_birth_day_label">Birth day</string>
+    <string name="nn_ri_profile_student_info_label">Student info</string>
+    <string name="nn_ri_student_info_value">Android Student - Wealth Tracker</string>
+    <string name="nt_li_input_title">Add Financial Data</string>
+    <string name="nt_li_analytics_title">Portfolio Analytics</string>
+    <string name="nt_li_profile_title">Student Profile</string>
+</resources>
